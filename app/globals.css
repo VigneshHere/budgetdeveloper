@@ -5,3 +5,9 @@
 html {
   background: #0a0a0a;
 }
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
